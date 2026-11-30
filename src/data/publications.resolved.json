@@ -17,7 +17,7 @@
       "doi": "10.7554/elife.36401",
       "url": "https://doi.org/10.7554/elife.36401",
       "type": "article",
-      "citations": 229
+      "citations": 219
     }
   },
   "berrigan-2024": {
@@ -102,7 +102,7 @@
         "Yusu Wang",
         "Talmo Pereira"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "date": "2026-10-31",
       "doi": "10.48550/arxiv.2611.00688",
       "url": "https://doi.org/10.48550/arxiv.2611.00688",
@@ -173,7 +173,7 @@
       "doi": "10.1115/1.4053386",
       "url": "https://doi.org/10.1115/1.4053386",
       "type": "article",
-      "citations": 11
+      "citations": 10
     }
   },
   "charles-2020": {
@@ -207,7 +207,7 @@
       "authors": [
         "Yuan Cheng",
         "Yusi Chen",
-        "Myungji Kwak",
+        "Myung Ji Kwak",
         "Ross P. Kempner",
         "Rudramani Gyawali Singha",
         "Jared Winslow",
@@ -274,7 +274,7 @@
       "doi": "10.1016/j.cub.2018.06.011",
       "url": "https://doi.org/10.1016/j.cub.2018.06.011",
       "type": "article",
-      "citations": 86
+      "citations": 83
     },
     "10.1101/221044": {
       "title": "Discovery of a new song mode in\n                  <i>Drosophila</i>\n                  reveals hidden structure in the sensory and neural drivers of behavior",
@@ -395,7 +395,7 @@
       "doi": "10.7554/elife.59502",
       "url": "https://doi.org/10.7554/elife.59502",
       "type": "article",
-      "citations": 129
+      "citations": 116
     }
   },
   "duporge-2025": {
@@ -431,7 +431,7 @@
       "doi": "10.1186/s13007-022-00851-9",
       "url": "https://doi.org/10.1186/s13007-022-00851-9",
       "type": "article",
-      "citations": 20
+      "citations": 21
     }
   },
   "giovannucci-2017": {
@@ -448,7 +448,7 @@
         "Alexander D. Kloth",
         "Eftychios A. Pnevmatikakis",
         "Liam Paninski",
-        "Chris I. De Zeeuw",
+        "Chris Innocentius De Zeeuw",
         "Javier F. Medina",
         "Samuel S.‐H. Wang"
       ],
@@ -525,12 +525,12 @@
         "Manuel Zimmer",
         "Konrad Paul Kording"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "date": "2023-08-12",
       "doi": "10.48550/arxiv.2308.06578",
       "url": "https://doi.org/10.48550/arxiv.2308.06578",
       "type": "preprint",
-      "citations": 17
+      "citations": 18
     }
   },
   "hermsdorff-2018": {
@@ -639,7 +639,7 @@
       "doi": "10.7554/elife.57258",
       "url": "https://doi.org/10.7554/elife.57258",
       "type": "article",
-      "citations": 85
+      "citations": 78
     }
   },
   "kiffer-2026": {
@@ -764,7 +764,7 @@
       "doi": "10.48550/arxiv.2204.02842",
       "url": "https://doi.org/10.48550/arxiv.2204.02842",
       "type": "review",
-      "citations": 122
+      "citations": 116
     },
     "10.7554/elife.79305": {
       "title": "Open-source tools for behavioral video analysis: Setup, methods, and best practices",
@@ -783,7 +783,7 @@
       "doi": "10.7554/elife.79305",
       "url": "https://doi.org/10.7554/elife.79305",
       "type": "review",
-      "citations": 122
+      "citations": 116
     }
   },
   "marks-2026": {
@@ -850,7 +850,7 @@
       "doi": "10.1016/j.neuron.2026.08.012",
       "url": "https://doi.org/10.1016/j.neuron.2026.08.012",
       "type": "article",
-      "citations": 10
+      "citations": 7
     },
     "10.1101/2022.10.28.514263": {
       "title": "Amygdalostriatal transition zone neurons encode sustained cue responses to guide defensive behaviors",
@@ -971,7 +971,7 @@
       "doi": "10.1038/s41593-026-02413-x",
       "url": "https://doi.org/10.1038/s41593-026-02413-x",
       "type": "article",
-      "citations": 2
+      "citations": 1
     },
     "10.1101/2023.11.09.566421": {
       "title": "Social isolation recruits amygdala-medial prefrontal cortex projections to escalate alcohol drinking in male mice",
@@ -1040,7 +1040,7 @@
       "doi": "10.1038/s41592-018-0234-5",
       "url": "https://doi.org/10.1038/s41592-018-0234-5",
       "type": "article",
-      "citations": 755
+      "citations": 750
     },
     "10.1101/331181": {
       "title": "Fast animal pose estimation using deep neural networks",
@@ -1073,7 +1073,7 @@
       "doi": "10.1038/s41593-020-00734-z",
       "url": "https://doi.org/10.1038/s41593-020-00734-z",
       "type": "review",
-      "citations": 376
+      "citations": 371
     }
   },
   "pereira-2022": {
@@ -1107,7 +1107,7 @@
       "doi": "10.1038/s41592-022-01426-1",
       "url": "https://doi.org/10.1038/s41592-022-01426-1",
       "type": "article",
-      "citations": 1190
+      "citations": 1157
     },
     "10.1101/2020.08.31.276246": {
       "title": "SLEAP: Multi-animal pose tracking",
@@ -1151,7 +1151,7 @@
       "doi": "10.1038/s41592-025-02893-y",
       "url": "https://doi.org/10.1038/s41592-025-02893-y",
       "type": "article",
-      "citations": 13
+      "citations": 12
     },
     "10.1101/2024.05.03.592173": {
       "title": "Deep Imputation for Skeleton Data (DISK) for Behavioral Science",
@@ -1184,7 +1184,7 @@
         "Talmo Pereira",
         "Blake A. Richards"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "date": "2026-10-19",
       "doi": "10.48550/arxiv.2610.27279",
       "url": "https://doi.org/10.48550/arxiv.2610.27279",
@@ -1210,7 +1210,7 @@
       "doi": "10.1016/j.cub.2022.04.066",
       "url": "https://doi.org/10.1016/j.cub.2022.04.066",
       "type": "article",
-      "citations": 43
+      "citations": 46
     },
     "10.1101/2021.12.16.472962": {
       "title": "Isolation disrupts social interactions and destabilizes brain development in bumblebees",
@@ -1258,7 +1258,7 @@
       "doi": "10.1038/s41592-024-02318-2",
       "url": "https://doi.org/10.1038/s41592-024-02318-2",
       "type": "article",
-      "citations": 343
+      "citations": 331
     },
     "10.1101/2023.03.16.532307": {
       "title": "Keypoint-MoSeq: parsing behavior by linking point tracking to pose dynamics",
@@ -1326,7 +1326,7 @@
       "doi": "10.48550/arxiv.2511.20532",
       "url": "https://doi.org/10.48550/arxiv.2511.20532",
       "type": "preprint",
-      "citations": 14
+      "citations": 15
     }
   }
 }
