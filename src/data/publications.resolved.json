@@ -17,7 +17,7 @@
       "doi": "10.7554/elife.36401",
       "url": "https://doi.org/10.7554/elife.36401",
       "type": "article",
-      "citations": 229
+      "citations": 220
     }
   },
   "berrigan-2024": {
@@ -102,7 +102,7 @@
         "Yusu Wang",
         "Talmo Pereira"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "date": "2026-10-31",
       "doi": "10.48550/arxiv.2611.00688",
       "url": "https://doi.org/10.48550/arxiv.2611.00688",
@@ -173,7 +173,7 @@
       "doi": "10.1115/1.4053386",
       "url": "https://doi.org/10.1115/1.4053386",
       "type": "article",
-      "citations": 11
+      "citations": 10
     }
   },
   "charles-2020": {
@@ -191,7 +191,7 @@
         "Satrajit Ghosh",
         "Justus M. Kebschull",
         "William Silversmith",
-        "Joshua T Vogelstein"
+        "Joshua Tzvi Vogelstein"
       ],
       "venue": "Annual Review of Neuroscience",
       "date": "2020-04-13",
@@ -207,7 +207,7 @@
       "authors": [
         "Yuan Cheng",
         "Yusi Chen",
-        "Myungji Kwak",
+        "Myung Ji Kwak",
         "Ross P. Kempner",
         "Rudramani Gyawali Singha",
         "Jared Winslow",
@@ -274,7 +274,7 @@
       "doi": "10.1016/j.cub.2018.06.011",
       "url": "https://doi.org/10.1016/j.cub.2018.06.011",
       "type": "article",
-      "citations": 86
+      "citations": 83
     },
     "10.1101/221044": {
       "title": "Discovery of a new song mode in\n                  <i>Drosophila</i>\n                  reveals hidden structure in the sensory and neural drivers of behavior",
@@ -374,7 +374,7 @@
         "Cyrille C. Girardin",
         "Adam J. Calhoun",
         "Elise C. Ireland",
-        "Austin Burke",
+        "Austin T. Burke",
         "Sven Dorkenwald",
         "Claire E. McKellar",
         "Thomas Macrina",
@@ -395,7 +395,7 @@
       "doi": "10.7554/elife.59502",
       "url": "https://doi.org/10.7554/elife.59502",
       "type": "article",
-      "citations": 129
+      "citations": 119
     }
   },
   "duporge-2025": {
@@ -431,7 +431,7 @@
       "doi": "10.1186/s13007-022-00851-9",
       "url": "https://doi.org/10.1186/s13007-022-00851-9",
       "type": "article",
-      "citations": 20
+      "citations": 21
     }
   },
   "giovannucci-2017": {
@@ -448,7 +448,7 @@
         "Alexander D. Kloth",
         "Eftychios A. Pnevmatikakis",
         "Liam Paninski",
-        "Chris I. De Zeeuw",
+        "Chris Innocentius De Zeeuw",
         "Javier F. Medina",
         "Samuel S.‐H. Wang"
       ],
@@ -457,7 +457,7 @@
       "doi": "10.1038/nn.4531",
       "url": "https://doi.org/10.1038/nn.4531",
       "type": "article",
-      "citations": 239
+      "citations": 240
     }
   },
   "giovannucci-2018": {
@@ -495,7 +495,7 @@
         "George McDonald Church",
         "Netta Cohen",
         "Daniel A. Colón‐Ramos",
-        "Eva Dyer",
+        "Eva L. Dyer",
         "Christopher M. Fang-Yen",
         "Steven W. Flavell",
         "Miriam B. Goodman",
@@ -504,10 +504,10 @@
         "Konstantinos Kagias",
         "Shawn R. Lockery",
         "Yangning Lu",
-        "Adam Henry Marblestone",
+        "Adam Marblestone",
         "Jordan Matelsky",
         "Brett D. Mensh",
-        "Talmo D Pereira",
+        "Talmo Pereira",
         "Hanspeter Pfister",
         "Kanaka Rajan",
         "Horacio G. Rotstein",
@@ -519,18 +519,18 @@
         "Vineet Tiruvadi",
         "Vivek Venkatachalam",
         "Donglai Wei",
-        "Brock Wester",
+        "Brock A. Wester",
         "Guangyu Robert Yang",
         "Eviatar Yemini",
         "Manuel Zimmer",
         "Konrad Paul Kording"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "date": "2023-08-12",
       "doi": "10.48550/arxiv.2308.06578",
       "url": "https://doi.org/10.48550/arxiv.2308.06578",
       "type": "preprint",
-      "citations": 17
+      "citations": 19
     }
   },
   "hermsdorff-2018": {
@@ -568,26 +568,30 @@
   },
   "jia-2025": {
     "10.1101/2025.05.09.653162": {
-      "title": "Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular Neuromodulation",
+      "title": "The insular cortex tracks the socially-inferred value of inaccessible reward",
       "authors": [
         "Caroline Jia",
         "Andrea Tran",
+        "Nathaniel N. Nono",
         "Faith Aloboudi",
         "Ella Say",
         "Nick Thao",
+        "Minel Arinel",
+        "Darik A. O’Neil",
+        "Jianna Cressy",
+        "Bitna Joo",
+        "Eric G Stokes",
         "Christopher R. Lee",
         "Kanha Batra",
         "Amanda Nguyen",
         "Aneesh Bal",
-        "Nathaniel N. Nono",
         "Jeremy Delahanty",
         "May G. Chan",
         "Laurel R. Keyes",
         "Reesha R. Patel",
         "Romy Wichmann",
-        "Felix Taschbach",
+        "Lan Geng",
         "Yulong Li",
-        "Marcus K. Benna",
         "Talmo Pereira",
         "Hao Li",
         "Kay M. Tye"
@@ -639,7 +643,7 @@
       "doi": "10.7554/elife.57258",
       "url": "https://doi.org/10.7554/elife.57258",
       "type": "article",
-      "citations": 85
+      "citations": 78
     }
   },
   "kiffer-2026": {
@@ -729,7 +733,7 @@
         "Vijay Venu Thiyagarajan",
         "Kalen Clifton",
         "Deevanshu Goyal",
-        "Jerry Wu",
+        "Jerry D. Wu",
         "Arlo Sheridan",
         "Ana Vujić",
         "Kristen M. Harris",
@@ -764,7 +768,7 @@
       "doi": "10.48550/arxiv.2204.02842",
       "url": "https://doi.org/10.48550/arxiv.2204.02842",
       "type": "review",
-      "citations": 122
+      "citations": 120
     },
     "10.7554/elife.79305": {
       "title": "Open-source tools for behavioral video analysis: Setup, methods, and best practices",
@@ -783,7 +787,7 @@
       "doi": "10.7554/elife.79305",
       "url": "https://doi.org/10.7554/elife.79305",
       "type": "review",
-      "citations": 122
+      "citations": 120
     }
   },
   "marks-2026": {
@@ -817,7 +821,7 @@
         "James R. Howe",
         "Hao Li",
         "Maria N. Keisler",
-        "Shan Shao",
+        "Shan H. Shao",
         "Felix Taschbach",
         "Mackenzie Lemieux",
         "Faith Aloboudi",
@@ -850,7 +854,7 @@
       "doi": "10.1016/j.neuron.2026.08.012",
       "url": "https://doi.org/10.1016/j.neuron.2026.08.012",
       "type": "article",
-      "citations": 10
+      "citations": 7
     },
     "10.1101/2022.10.28.514263": {
       "title": "Amygdalostriatal transition zone neurons encode sustained cue responses to guide defensive behaviors",
@@ -902,8 +906,8 @@
         "Catalin Mitelut",
         "Marielisa Diez Castro",
         "Rachel R. Peterson",
-        "M Gonçalves",
-        "Jingjie Li",
+        "Maria Goncalves",
+        "Jennifer Li",
         "MM Gamer",
         "Simon R. O. Nilsson",
         "TD Pereira",
@@ -1040,7 +1044,7 @@
       "doi": "10.1038/s41592-018-0234-5",
       "url": "https://doi.org/10.1038/s41592-018-0234-5",
       "type": "article",
-      "citations": 755
+      "citations": 757
     },
     "10.1101/331181": {
       "title": "Fast animal pose estimation using deep neural networks",
@@ -1073,7 +1077,7 @@
       "doi": "10.1038/s41593-020-00734-z",
       "url": "https://doi.org/10.1038/s41593-020-00734-z",
       "type": "review",
-      "citations": 376
+      "citations": 377
     }
   },
   "pereira-2022": {
@@ -1107,7 +1111,7 @@
       "doi": "10.1038/s41592-022-01426-1",
       "url": "https://doi.org/10.1038/s41592-022-01426-1",
       "type": "article",
-      "citations": 1190
+      "citations": 1175
     },
     "10.1101/2020.08.31.276246": {
       "title": "SLEAP: Multi-animal pose tracking",
@@ -1151,7 +1155,7 @@
       "doi": "10.1038/s41592-025-02893-y",
       "url": "https://doi.org/10.1038/s41592-025-02893-y",
       "type": "article",
-      "citations": 13
+      "citations": 12
     },
     "10.1101/2024.05.03.592173": {
       "title": "Deep Imputation for Skeleton Data (DISK) for Behavioral Science",
@@ -1184,7 +1188,7 @@
         "Talmo Pereira",
         "Blake A. Richards"
       ],
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "date": "2026-10-19",
       "doi": "10.48550/arxiv.2610.27279",
       "url": "https://doi.org/10.48550/arxiv.2610.27279",
@@ -1210,7 +1214,7 @@
       "doi": "10.1016/j.cub.2022.04.066",
       "url": "https://doi.org/10.1016/j.cub.2022.04.066",
       "type": "article",
-      "citations": 43
+      "citations": 47
     },
     "10.1101/2021.12.16.472962": {
       "title": "Isolation disrupts social interactions and destabilizes brain development in bumblebees",
@@ -1258,7 +1262,7 @@
       "doi": "10.1038/s41592-024-02318-2",
       "url": "https://doi.org/10.1038/s41592-024-02318-2",
       "type": "article",
-      "citations": 343
+      "citations": 337
     },
     "10.1101/2023.03.16.532307": {
       "title": "Keypoint-MoSeq: parsing behavior by linking point tracking to pose dynamics",
@@ -1309,7 +1313,7 @@
         "Hutton Saunders",
         "Austin O. Barbano",
         "Akira Nagamori",
-        "Ayesha R. Thanawalla",
+        "Ayesha Thanawalla",
         "Kee Wui Huang",
         "Fabian Plum",
         "Hendrik K. Beck",
@@ -1326,7 +1330,7 @@
       "doi": "10.48550/arxiv.2511.20532",
       "url": "https://doi.org/10.48550/arxiv.2511.20532",
       "type": "preprint",
-      "citations": 14
+      "citations": 15
     }
   }
 }
