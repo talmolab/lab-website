@@ -34,6 +34,14 @@
 # Conference papers (NeurIPS and its workshops) have no DOI. Their version of record is
 # a manual block linking OpenReview or the venue, and the arXiv version is the preprint.
 # Dates are when OpenReview published the accepted paper.
+- key: dzirasa-2026
+  # Policy Forum, Science 394 (6829), 1189-1192.
+  published: { doi: "10.1126/science.aej1866" }
+  # Marks as the publisher prints them: https://www.science.org/doi/10.1126/science.aej1866
+  # (from the PDF, read 2026-12-14): the one contact email is Dzirasa's.
+  corresponding: ["Kafui Dzirasa"]
+  # No thumbnail: the piece's only image is a licensed news photo (The New York Times/Redux).
+
 - key: leonardis-2026
   # LUC3D. bioRxiv's new DOI prefix (10.64898) since late 2026.
   published: { doi: "10.64898/2026.11.17.767188" }
