@@ -32,11 +32,11 @@ type Role = (typeof ROLE_ORDER)[number];
  *  never by hand. Friends of the lab come last, as on the live site. */
 export const GROUPS: { name: string; roles: Role[] }[] = [
   { name: 'Principal investigator', roles: ['pi'] },
-  { name: 'Administration', roles: ['admin'] },
-  { name: 'Software engineers', roles: ['software-engineer', 'scientific-programmer', 'bioinformatics-analyst'] },
   // Staff scientists sit with the postdocs whenever the lab has one.
   { name: 'Postdocs', roles: ['staff-scientist', 'postdoc'] },
   { name: 'Graduate students', roles: ['phd-student', 'phd-rotation', 'ms-student'] },
+  { name: 'Administration', roles: ['admin'] },
+  { name: 'Software engineers', roles: ['software-engineer', 'scientific-programmer', 'bioinformatics-analyst'] },
   { name: 'Research assistants', roles: ['research-assistant'] },
   {
     name: 'Interns',
@@ -51,8 +51,8 @@ export const GROUPS: { name: string; roles: Role[] }[] = [
  *  Each group keeps its label, above its first card. The groups of a flow must be
  *  adjacent in GROUPS; a name that is not in GROUPS fails the build. */
 export const FLOWS: string[][] = [
-  ['Administration', 'Software engineers'],
   ['Postdocs', 'Graduate students'],
+  ['Administration', 'Software engineers'],
 ];
 
 for (const flow of FLOWS) {

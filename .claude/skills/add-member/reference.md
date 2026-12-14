@@ -48,8 +48,8 @@ Quote every string. A bare `2024` is read as a number and fails the schema.
 The order of `ROLE_ORDER` in `src/content.config.ts` is the sort order of the team
 page. Never hand-order people.
 
-`pi`, `admin`, `software-engineer`, `scientific-programmer`, `bioinformatics-analyst`,
-`staff-scientist`, `postdoc`, `phd-student`, `phd-rotation`, `ms-student`,
+`pi`, `staff-scientist`, `postdoc`, `phd-student`, `phd-rotation`, `ms-student`,
+`admin`, `software-engineer`, `scientific-programmer`, `bioinformatics-analyst`,
 `research-assistant`, `undergrad-intern`, `undergrad-summer-intern`,
 `highschool-intern`, `highschool-summer-intern`, `friend`, `robot`
 
