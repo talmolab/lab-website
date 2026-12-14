@@ -34,6 +34,12 @@
 # Conference papers (NeurIPS and its workshops) have no DOI. Their version of record is
 # a manual block linking OpenReview or the venue, and the arXiv version is the preprint.
 # Dates are when OpenReview published the accepted paper.
+# DISCOVERED 2026-12-14 — review before merging.
+# Research to improve the psychological well-being of dogs
+# Science · 2026-12-10
+- key: dzirasa-2026
+  published: { doi: "10.1126/science.aej1866" }
+
 - key: leonardis-2026
   # LUC3D. bioRxiv's new DOI prefix (10.64898) since late 2026.
   published: { doi: "10.64898/2026.11.17.767188" }
