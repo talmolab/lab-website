@@ -3,12 +3,12 @@
 # ARRAY ORDER IS DISPLAY ORDER. Do not sort by stars or last-pushed; the ordering
 # is an editorial judgement about what someone landing here should see first.
 #
-# group   sleap | virtual-biology | phenoinformatics | teaching: the sections of the
+# group   sleap | virtual-biology | phenoinformatics | more: the sections of the
 #         Tools page, whose order, names and notes are in src/pages/tools/index.astro.
 #         The SLEAP ecosystem leads; the next two are research areas
 #         (src/content/areas/); the last is for what serves no single area.
 #         sleap-roots uses SLEAP but belongs to phenoinformatics.
-#         The home page lists the first five tools in this file.
+#         The home page lists the first six tools in this file.
 # media   Optional list of figures or clips shown with the repo. Same shape as an
 #         area's media (see scripts/encode-clip.sh, which prints the block).
 # title   How the lab writes the name, when it is not the repo name (SLEAP, DREEM).
@@ -46,6 +46,14 @@
     Useful on its own if you need to move between formats without installing SLEAP.
   links:
     - { label: Docs, url: http://io.sleap.ai }
+
+- repo: talmolab/sleap-io.js
+  group: sleap
+  blurb: >-
+    The sleap-io companion for JavaScript and TypeScript. Reads and writes SLEAP files
+    in the browser or in Node.js, streaming large ones rather than loading them whole.
+  links:
+    - { label: Docs, url: http://iojs.sleap.ai/ }
 
 - repo: talmolab/sleap-app
   group: sleap
@@ -100,9 +108,9 @@
   links:
     - { label: Paper, url: https://doi.org/10.34133/plantphenomics.0175 }
 
-# ── demos and teaching ────────────────────────────────────────────────────────
+# ── more from the lab ─────────────────────────────────────────────────────────
 - repo: talmolab/vibes
-  group: teaching
+  group: more
   blurb: >-
     Self-contained HTML tools and applets, including real-time webcam pose tracking
     and interactive keypoint subspace analysis. Small, single-purpose, and
@@ -110,8 +118,14 @@
   links:
     - { label: vibes.tlab.sh, url: http://vibes.tlab.sh/ }
 
+- repo: talmolab/lab-website
+  group: more
+  blurb: >-
+    The source of this website: a static site built with Astro and served by
+    Cloudflare Workers. Every change to it goes through a pull request.
+
 - repo: talmolab/lablink
-  group: teaching
+  group: more
   blurb: >-
     A cloud-based virtual teaching lab reachable from a browser, used to give
     workshop and course participants a working GPU environment without asking them

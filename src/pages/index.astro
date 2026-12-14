@@ -17,7 +17,7 @@ const pubs = await allPubs();
 const recent = pubs.slice(0, 5);
 const repos = (await getCollection('repos'))
   .sort((a, b) => a.data.order - b.data.order)
-  .slice(0, 5);
+  .slice(0, 6);
 const letters = 'abcdefghij';
 ---
 <Base>

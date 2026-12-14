@@ -240,7 +240,7 @@ const repos = defineCollection({
      *  stars or recency (§6.3). */
     order: z.number(),
     /** The Tools page section it sits in. */
-    group: z.enum(['sleap', 'virtual-biology', 'phenoinformatics', 'teaching']),
+    group: z.enum(['sleap', 'virtual-biology', 'phenoinformatics', 'more']),
     /** How the lab writes the name, when it is not the repo name ("SLEAP", "DREEM"). */
     title: z.string().optional(),
     blurb: z.string().optional(),
