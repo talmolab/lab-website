@@ -239,7 +239,8 @@ const repos = defineCollection({
     /** Position in repos.yaml. Display order is editorial, never derived from
      *  stars or recency (§6.3). */
     order: z.number(),
-    group: z.enum(['maintained', 'research', 'archived']),
+    /** The Tools page section it sits in. */
+    group: z.enum(['sleap', 'virtual-biology', 'phenoinformatics', 'teaching']),
     /** How the lab writes the name, when it is not the repo name ("SLEAP", "DREEM"). */
     title: z.string().optional(),
     blurb: z.string().optional(),

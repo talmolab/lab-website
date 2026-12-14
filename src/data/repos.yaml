@@ -3,10 +3,12 @@
 # ARRAY ORDER IS DISPLAY ORDER. Do not sort by stars or last-pushed; the ordering
 # is an editorial judgement about what someone landing here should see first.
 #
-# group   maintained | research | archived — lifecycle states that set support
-#         expectations, not popularity tiers. GitHub gives no signal here: none of
-#         these repos is flagged archived and all were pushed within weeks, so the
-#         grouping is a human call and nothing else.
+# group   sleap | virtual-biology | phenoinformatics | teaching: the sections of the
+#         Tools page, whose order, names and notes are in src/pages/tools/index.astro.
+#         The SLEAP ecosystem leads; the next two are research areas
+#         (src/content/areas/); the last is for what serves no single area.
+#         sleap-roots uses SLEAP but belongs to phenoinformatics.
+#         The home page lists the first five tools in this file.
 # media   Optional list of figures or clips shown with the repo. Same shape as an
 #         area's media (see scripts/encode-clip.sh, which prints the block).
 # title   How the lab writes the name, when it is not the repo name (SLEAP, DREEM).
@@ -17,10 +19,10 @@
 # The loader fills in language, license, topics, last-pushed and stars from the
 # GitHub API. If that call fails the page still renders from this file alone.
 
-# ── maintained ───────────────────────────────────────────────────────────────
+# ── SLEAP ecosystem ───────────────────────────────────────────────────────────
 - repo: talmolab/sleap
   title: SLEAP
-  group: maintained
+  group: sleap
   blurb: >-
     A deep learning framework for multi-animal pose tracking. SLEAP is the lab's
     flagship tool and the basis of most of what follows: label a few frames, train
@@ -30,7 +32,7 @@
     - { label: Paper, url: https://doi.org/10.1038/s41592-022-01426-1 }
 
 - repo: talmolab/sleap-nn
-  group: maintained
+  group: sleap
   blurb: >-
     The neural network backend for training and inference, split out of SLEAP so
     the models can be developed and used independently of the labelling GUI.
@@ -38,7 +40,7 @@
     - { label: Docs, url: https://nn.sleap.ai/ }
 
 - repo: talmolab/sleap-io
-  group: maintained
+  group: sleap
   blurb: >-
     Standalone utilities for reading, writing and converting pose tracking data.
     Useful on its own if you need to move between formats without installing SLEAP.
@@ -46,40 +48,33 @@
     - { label: Docs, url: http://io.sleap.ai }
 
 - repo: talmolab/sleap-app
-  group: maintained
+  group: sleap
   blurb: >-
     A web-based labelling GUI for SLEAP, running in the browser rather than as a
     desktop install.
 
 - repo: talmolab/dreem
   title: DREEM
-  group: maintained
+  group: sleap
   blurb: >-
     DREEM Relates Every Entity's Motion — global tracking that links detections
     into identities across a whole video rather than frame to frame.
   links:
     - { label: Docs, url: https://dreem.sleap.ai }
 
-- repo: talmolab/sleap-roots
-  group: maintained
+- repo: talmolab/luc3d
+  title: LUC3D
+  group: sleap
   blurb: >-
-    Analysis tools for SLEAP-based plant root phenotyping, built with the Busch lab
-    and the Harnessing Plants Initiative.
+    Label Unification and Correspondence in 3D — a multi-view pose annotation GUI
+    that runs as static files in the browser, with DLT triangulation and
+    reprojection built in.
   links:
-    - { label: Paper, url: https://doi.org/10.34133/plantphenomics.0175 }
+    - { label: Docs, url: https://talmolab.github.io/luc3d-docs }
 
-- repo: talmolab/lablink
-  group: maintained
-  blurb: >-
-    A cloud-based virtual teaching lab reachable from a browser, used to give
-    workshop and course participants a working GPU environment without asking them
-    to install anything.
-  links:
-    - { label: Docs, url: https://talmolab.github.io/lablink/ }
-
-# ── research ─────────────────────────────────────────────────────────────────
+# ── virtual biology ───────────────────────────────────────────────────────────
 - repo: talmolab/track-mjx
-  group: research
+  group: virtual-biology
   blurb: >-
     Training control policies through motion imitation with deep reinforcement
     learning. Part of MIMIC-MJX, alongside STAC-MJX, and covers the rodent, fruit
@@ -90,27 +85,36 @@
 
 - repo: talmolab/stac-mjx
   title: STAC-MJX
-  group: research
+  group: virtual-biology
   blurb: >-
     STAC implemented on MJX for GPU-accelerated inverse kinematics — fitting a
     physical body model to markerless motion tracking data. The other half of
     MIMIC-MJX.
 
-- repo: talmolab/luc3d
-  title: LUC3D
-  group: research
+# ── phenoinformatics ──────────────────────────────────────────────────────────
+- repo: talmolab/sleap-roots
+  group: phenoinformatics
   blurb: >-
-    Label Unification and Correspondence in 3D — a multi-view pose annotation GUI
-    that runs as static files in the browser, with DLT triangulation and
-    reprojection built in.
+    Analysis tools for SLEAP-based plant root phenotyping, built with the Busch lab
+    and the Harnessing Plants Initiative.
   links:
-    - { label: Docs, url: https://talmolab.github.io/luc3d-docs }
+    - { label: Paper, url: https://doi.org/10.34133/plantphenomics.0175 }
 
+# ── demos and teaching ────────────────────────────────────────────────────────
 - repo: talmolab/vibes
-  group: research
+  group: teaching
   blurb: >-
     Self-contained HTML tools and applets, including real-time webcam pose tracking
     and interactive keypoint subspace analysis. Small, single-purpose, and
     deliberately disposable.
   links:
     - { label: vibes.tlab.sh, url: http://vibes.tlab.sh/ }
+
+- repo: talmolab/lablink
+  group: teaching
+  blurb: >-
+    A cloud-based virtual teaching lab reachable from a browser, used to give
+    workshop and course participants a working GPU environment without asking them
+    to install anything.
+  links:
+    - { label: Docs, url: https://talmolab.github.io/lablink/ }

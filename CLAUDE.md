@@ -86,7 +86,8 @@ guardrail on content.
   sets. Thumbnails:
   `node scripts/paper-thumb.mjs <key> <figure>`. Keep them local: `image:` accepts a URL,
   but a hotlinked publisher figure breaks whenever the publisher says so.
-- **repos**: `src/data/repos.yaml`, array order is display order; optional `title`
+- **repos**: `src/data/repos.yaml`, array order is display order; `group` is the Tools
+  page section (SLEAP ecosystem first, then research areas); optional `title`
   (display name) and `media:` list.
 - **areas**: `src/content/areas/*.md`, the lab's three research directions, after the
   2025 research statement: biological motion capture (the statement's "scientific

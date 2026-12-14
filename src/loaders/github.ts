@@ -4,7 +4,7 @@ import type { Loader } from 'astro/loaders';
 
 type RepoEntry = {
   repo: string;
-  group: 'maintained' | 'research' | 'archived';
+  group: 'sleap' | 'virtual-biology' | 'phenoinformatics' | 'teaching';
   title?: string;
   blurb?: string;
   image?: string;
