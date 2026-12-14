@@ -12,20 +12,20 @@ const yearMonth = z
   .string()
   .regex(/^\d{4}(-(0[1-9]|1[0-2]))?$/, 'expected YYYY or YYYY-MM');
 
-/** Ordered most to least senior. Position in this array IS the sort rank, so the
+/** In team page order, top to bottom. Position in this array IS the sort rank, so the
  *  team page never needs hand-ordering (§6.2) — the live site currently shows
  *  staff scientists below undergraduate interns because ordering is manual. */
 export const ROLE_ORDER = [
   'pi',
-  'admin',
-  'software-engineer',
-  'scientific-programmer',
-  'bioinformatics-analyst',
   'staff-scientist',
   'postdoc',
   'phd-student',
   'phd-rotation',
   'ms-student',
+  'admin',
+  'software-engineer',
+  'scientific-programmer',
+  'bioinformatics-analyst',
   'research-assistant',
   'undergrad-intern',
   'undergrad-summer-intern',

@@ -8,6 +8,7 @@ appointments:
     end: "2026-07"
   - role: phd-student
     start: "2026-07"
+    coAdvisor: "Eiman Azim"
     program: ngp
 ---
 
