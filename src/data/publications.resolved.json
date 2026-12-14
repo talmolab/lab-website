@@ -417,6 +417,48 @@
       "citations": 13
     }
   },
+  "dzirasa-2026": {
+    "10.1126/science.aej1866": {
+      "title": "Research to improve the psychological well-being of dogs",
+      "authors": [
+        "Kafui Dzirasa",
+        "Margaret E. Gruen",
+        "Jean Mary Zarate",
+        "Ishmail Abdus-Saboor",
+        "Raag D. Airan",
+        "David Anderson",
+        "Sharon Campbell",
+        "David E. Carlson",
+        "Frances Chen",
+        "Tonya Cherukuri",
+        "Latasha Crawford",
+        "Gail C. Golab",
+        "Courtney Rory Goodwin",
+        "Anamarie C. Johnson",
+        "Shaniece Jones",
+        "Conor Liston",
+        "Hannes Lohi",
+        "Erica Kimmerling",
+        "Stephanie A. Montgomery",
+        "Louis J. Muglia",
+        "Natasha Olby",
+        "Sudip S. Parikh",
+        "Talmo Pereira",
+        "Matthias Stangl",
+        "Christofer Nelson",
+        "Hongkui Zeng",
+        "Lindsay J. Marshall",
+        "Kathleen M. Conlee",
+        "Brian A. Hare"
+      ],
+      "venue": "Science",
+      "date": "2026-12-10",
+      "doi": "10.1126/science.aej1866",
+      "url": "https://doi.org/10.1126/science.aej1866",
+      "type": "article",
+      "citations": 0
+    }
+  },
   "gall-2022": {
     "10.1186/s13007-022-00851-9": {
       "title": "Fast estimation of plant growth dynamics using deep neural networks",
