@@ -77,6 +77,8 @@
   # The project page is linked from the arXiv paper.
   links:
     - { label: "Project page", url: "https://kbian.org/TopoMimic-website/" }
+  # Corresponding author per Talmo (2026-12-15): the workshop paper prints no marks.
+  corresponding: ["Talmo D. Pereira"]
 
 - key: bian-2026b
   # NeurIPS 2026 Workshop on Neuro-Symbolic Embodied Intelligence (NEmo), oral. No arXiv
@@ -100,6 +102,8 @@
   # The paper's first page: "Website: kbian.org/Code2Act-website".
   links:
     - { label: "Project page", url: "https://kbian.org/Code2Act-website/" }
+  # Corresponding author per Talmo (2026-12-15): the workshop paper prints no marks.
+  corresponding: ["Talmo Pereira"]
 
 - key: sirbu-2026
   # NeurIPS 2026 (main conference, poster)
@@ -168,6 +172,8 @@
   preprint: { doi: "10.48550/arxiv.2511.21848" }
   # Thumbnail: Fig. 1B (arXiv HTML).
   image: "papers/leonardis-2025.webp"
+  # Corresponding author per Talmo (2026-12-15): the workshop paper prints no marks.
+  corresponding: ["Talmo Pereira"]
 
 - key: jia-2025
   # Tye lab. The Research Square copy (10.21203/rs.3.rs-6615222/v1) is the same work.
@@ -424,3 +430,7 @@
 - key: hobbs-2016
   published: { doi: "10.1186/s13015-016-0082-8" }
   image: "papers/hobbs-2016.webp"
+  # Marks as the publisher prints them: https://almob.biomedcentral.com/articles/10.1186/s13015-016-0082-8
+  #   (read 2026-12-15): "Elizabeth T. Hobbs and Talmo Pereira contributed equally to this
+  #   work and should be considered co-first authors."
+  equal: ["Elizabeth T. Hobbs", "Talmo Pereira"]
