@@ -34,6 +34,57 @@
 # Conference papers (NeurIPS and its workshops) have no DOI. Their version of record is
 # a manual block linking OpenReview or the venue, and the arXiv version is the preprint.
 # Dates are when OpenReview published the accepted paper.
+- key: mohanta-2026
+  # NeMoE. bioRxiv preprint, v1 posted 2026-12-16.
+  published: { doi: "10.64898/2026.12.14.773937" }
+  # Marks as the PDF prints them: https://www.biorxiv.org/content/10.64898/2026.12.14.773937v1.full.pdf
+  # (read 2026-12-17): "These authors contributed equally"; correspondence tye@salk.edu (K.M.T.).
+  equal: ["Sounak Mohanta", "Kanha Batra", "Anousheh Bakhti-Suroosh"]
+  corresponding: ["Kay M. Tye"]
+
+- key: palle-2017
+  # bioRxiv 168492: v1 posted 2017-07-27 (hence the key), v2 with the lab's SLEAP analysis
+  #   posted 2026-12-15 with 24 authors. A manual block, though it has a DOI: OpenAlex
+  #   still holds v1's 12-author record (no Pereira), and the overlay can override only
+  #   venue and date. Authors as the v2 PDF prints them; Crossref's record agrees.
+  #   Once OpenAlex catches up, this can go back to `published: { doi: ..., date: ... }`.
+  manual:
+    title: "Stress inverts the role of ventral tegmental area dopamine in social behavior of female mice"
+    authors:
+      - "Anna Pallé"
+      - "Romy Wichmann"
+      - "Christopher R. Lee"
+      - "Caitlin M. Vander Weele"
+      - "Stephanie Tang"
+      - "Faisal Alghamdi"
+      - "Ariella S. Yosafat"
+      - "Evelien H.S. Schut"
+      - "Jeroen P. H. Verharen"
+      - "Suganya Subramaniam"
+      - "Tristan B. Tuazon"
+      - "Manuel Vasconcelos"
+      - "Bra’a Durubeh"
+      - "May G. Chan"
+      - "Faith Aloboudi"
+      - "Jianna Cressy"
+      - "Francesca Massa"
+      - "Cody A. Siciliano"
+      - "Ehsan M. Izadmehr"
+      - "Craig P. Wildes"
+      - "Eyal Y. Kimchi"
+      - "Laurel Keyes"
+      - "Talmo Pereira"
+      - "Kay M. Tye"
+    venue: "bioRxiv"
+    date: "2026-12-15"
+    doi: "10.1101/168492"
+    type: "posted-content"
+    link: "https://doi.org/10.1101/168492"
+  # Marks as the v2 PDF prints them: https://www.biorxiv.org/content/10.1101/168492v2.full.pdf
+  # (read 2026-12-17): "These authors contributed equally"; Tye is the corresponding author.
+  equal: ["Anna Pallé", "Romy Wichmann", "Christopher R. Lee"]
+  corresponding: ["Kay M. Tye"]
+
 - key: dzirasa-2026
   # Policy Forum, Science 394 (6829), 1189-1192.
   published: { doi: "10.1126/science.aej1866" }
@@ -266,6 +317,8 @@
   preprint: { doi: "10.1101/2023.11.20.567949" }
   published: { doi: "10.34133/plantphenomics.0175" }
   image: "papers/berrigan-2023.png"
+  # Corresponding authors per Talmo (2026-12-17): co-corresponding with Wolfgang Busch.
+  corresponding: ["Wolfgang Busch", "Talmo Pereira"]
 
 - key: mitelut-2023
   # associated BY HAND, confirmed by Talmo (2026-11-20): the PLoS Biology paper is the
