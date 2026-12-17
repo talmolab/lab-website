@@ -37,7 +37,7 @@ onto talmolab.org once the gate passes.
 | Figure: "The lab, ca. 2024. Photo credit: Chris Keeney" | `2024-08-06.lab-group1.jpg` | → `/team` | Home, lab section, same caption and credit, links to Team | kept |
 | Figure: "The lab, ca. 2022. Photo credit: Chris Keeney" | `the-lab.jpg` | → `/team` | Team page, beside the alumni list, same caption and credit | moved |
 | — | `sleap_movie.gif`, `root_sleap.gif`, `nn_systems.png` | → research | Home "Research" panel: three figures, one per research direction, each linking to its section on `/research/` | new (old media) |
-| — | — | — | Home: recent publications, maintained tools, join block | new |
+| — | — | — | Home: recent publications, the first six tools, join block | new |
 
 ## `/research/`
 
@@ -65,7 +65,7 @@ onto talmolab.org once the gate passes.
 
 | Block | Media | Links | New site | Status |
 |---|---|---|---|---|
-| Lorem ipsum intro; "Featured" and "More" cards from `_data/tools.yaml` (5 placeholder entries, `images/photo.jpg`, links to github.com) | placeholder | — | A real tools page from `src/data/repos.yaml`: Maintained, then Research code, in editorial order, each with description, language, licence, docs and source links. Not in the live nav; in the new nav. | improved |
+| Lorem ipsum intro; "Featured" and "More" cards from `_data/tools.yaml` (5 placeholder entries, `images/photo.jpg`, links to github.com) | placeholder | — | A real tools page from `src/data/repos.yaml`: the SLEAP ecosystem, then by research area, in editorial order, each with description, language, licence, docs and source links. Not in the live nav; in the new nav. | improved |
 
 ## `/team/`
 
