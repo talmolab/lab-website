@@ -44,8 +44,42 @@
 
 - key: palle-2017
   # bioRxiv 168492: v1 posted 2017-07-27 (hence the key), v2 with the lab's SLEAP analysis
-  #   posted 2026-12-15 under a new title. Listed by v2's date.
-  published: { doi: "10.1101/168492", date: "2026-12-15" }
+  #   posted 2026-12-15 with 24 authors. A manual block, though it has a DOI: OpenAlex
+  #   still holds v1's 12-author record (no Pereira), and the overlay can override only
+  #   venue and date. Authors as the v2 PDF prints them; Crossref's record agrees.
+  #   Once OpenAlex catches up, this can go back to `published: { doi: ..., date: ... }`.
+  manual:
+    title: "Stress inverts the role of ventral tegmental area dopamine in social behavior of female mice"
+    authors:
+      - "Anna Pallé"
+      - "Romy Wichmann"
+      - "Christopher R. Lee"
+      - "Caitlin M. Vander Weele"
+      - "Stephanie Tang"
+      - "Faisal Alghamdi"
+      - "Ariella S. Yosafat"
+      - "Evelien H.S. Schut"
+      - "Jeroen P. H. Verharen"
+      - "Suganya Subramaniam"
+      - "Tristan B. Tuazon"
+      - "Manuel Vasconcelos"
+      - "Bra’a Durubeh"
+      - "May G. Chan"
+      - "Faith Aloboudi"
+      - "Jianna Cressy"
+      - "Francesca Massa"
+      - "Cody A. Siciliano"
+      - "Ehsan M. Izadmehr"
+      - "Craig P. Wildes"
+      - "Eyal Y. Kimchi"
+      - "Laurel Keyes"
+      - "Talmo Pereira"
+      - "Kay M. Tye"
+    venue: "bioRxiv"
+    date: "2026-12-15"
+    doi: "10.1101/168492"
+    type: "posted-content"
+    link: "https://doi.org/10.1101/168492"
   # Marks as the v2 PDF prints them: https://www.biorxiv.org/content/10.1101/168492v2.full.pdf
   # (read 2026-12-17): "These authors contributed equally"; Tye is the corresponding author.
   equal: ["Anna Pallé", "Romy Wichmann", "Christopher R. Lee"]
